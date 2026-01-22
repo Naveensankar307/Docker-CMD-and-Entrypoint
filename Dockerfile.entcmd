@@ -1,0 +1,3 @@
+FROM alpine
+ENTRYPOINT [ "echo" ]
+CMD [ "It is combination of entrypoint and cmd" ]
